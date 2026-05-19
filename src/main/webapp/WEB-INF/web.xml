@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+    <welcome-file-list>
+    <welcome-file>noticias</welcome-file>
+    </welcome-file-list>
+
+
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>Model.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>Model.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+
+	<servlet>
+	    <servlet-name>NoticiaServlet</servlet-name>
+	    <servlet-class>Model.NoticiaServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	    <servlet-name>NoticiaServlet</servlet-name>
+	    <url-pattern>/noticia</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+    <servlet-name>ListarNoticiaServlet</servlet-name>
+    <servlet-class>Model.ListarNoticiaServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+    <servlet-name>ListarNoticiaServlet</servlet-name>
+    <url-pattern>/listarNoticias</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+    <servlet-name>EditarNoticiaServlet</servlet-name>
+    <servlet-class>Model.EditarNoticiaServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+    <servlet-name>EditarNoticiaServlet</servlet-name>
+    <url-pattern>/editarNoticia</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+    <servlet-name>NoticiaPublicaServlet</servlet-name>
+    <servlet-class>Model.NoticiaPublicaServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+    <servlet-name>NoticiaPublicaServlet</servlet-name>
+    <url-pattern>/noticias</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+    <servlet-name>ContactoServlet</servlet-name>
+    <servlet-class>Model.ContactoServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+    <servlet-name>ContactoServlet</servlet-name>
+    <url-pattern>/contacto</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+    <servlet-name>MensajesServlet</servlet-name>
+    <servlet-class>Model.MensajesServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+    <servlet-name>MensajesServlet</servlet-name>
+    <url-pattern>/mensajes</url-pattern>
+	</servlet-mapping>
+	
+	
+	<servlet>
+    <servlet-name>BuscarServlet</servlet-name>
+    <servlet-class>Model.BuscarServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+    <servlet-name>BuscarServlet</servlet-name>
+    <url-pattern>/buscar</url-pattern>
+	</servlet-mapping>
+</web-app>
